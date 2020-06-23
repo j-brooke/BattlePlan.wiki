@@ -27,7 +27,7 @@ The map is made up of four different kinds of terrain:
 * `  ` Open - Units can move, see, and attack through open terrain.
 * `:` Stone - Blocks movement, vision, and attacks.
 * `~` Water - Blocks movement but not vision or attacks.
-* `@` Open - Blocks vision but not movement or attacks.
+* `@` Fog - Blocks vision but not movement or attacks.
 
 ## Attackers
 
